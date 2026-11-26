@@ -40,11 +40,8 @@ class AnimatedScrollActivity extends ScrollActivity {
   /// animation to stop before it reaches the end.
   Future<void> get done => _completer.future;
 
-  /// Indicates whether the scroll animation has finished.
-  ///
-  /// This property returns `true` if the time elapsed since the animation
-  /// started has exceeded the total duration of the [ScrollAnimation].
-  bool get isFinished => _elapsed > _animation.duration;
+  /// Indicates whether the activity was disposed or its duration has elapsed.
+  bool get isFinished => _isDisposed || _elapsed > _animation.duration;
 
   /// The current target value of the scroll offset for the animation.
   double get targetValue => _animation.targetValue.dy;

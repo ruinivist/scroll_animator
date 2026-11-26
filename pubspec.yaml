@@ -16,5 +16,5 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: "flutter"
-  # When updating this package, you must also audit the ruleset in analysis_options.yaml!
-  lints: "^5.0.0"
+  # The explicit ruleset in analysis_options.yaml is independent of lints.
+  lints: ">=5.0.0 <7.0.0"
